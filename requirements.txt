@@ -1,0 +1,32 @@
+# Coding Agent 依赖包
+# Python 3.11+
+
+# LangGraph 核心
+langgraph>=0.0.20
+
+# LangChain
+langchain>=0.1.0
+langchain-core>=0.1.0
+
+# LangChain OpenAI 集成 (用于字节方舟兼容)
+langchain-openai>=0.0.5
+
+# 字节方舟 SDK (可选)
+volcengine>=1.0.0
+
+# Web/API 框架
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+
+# 测试
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+
+# 工具库
+tenacity>=8.2.0
+structlog>=24.0.0
+
+# 数据处理
+pyyaml>=6.0.0
+python-dotenv>=1.0.0
